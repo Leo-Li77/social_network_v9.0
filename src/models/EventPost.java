@@ -1,4 +1,4 @@
-package posts;
+package models;
 
 public class EventPost extends Post {
     private String eventName;

@@ -1,6 +1,6 @@
 package main;
 
-import news.NewsFeed;
+import controllers.NewsFeed;
 import java.util.Scanner;
 
 public class Driver {

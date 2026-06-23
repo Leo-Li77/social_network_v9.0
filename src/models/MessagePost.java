@@ -1,4 +1,4 @@
-package posts;
+package models;
 
 public class MessagePost extends LikedPost {
     private String message;

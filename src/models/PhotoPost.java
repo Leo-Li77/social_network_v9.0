@@ -1,4 +1,4 @@
-package posts;
+package models;
 
 public class PhotoPost extends LikedPost {
     private String filename;

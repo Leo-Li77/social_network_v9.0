@@ -1,16 +1,18 @@
-package news;
+package controllers;
 
-import posts.*;
+import models.*;
 import java.io.*;
-import java.util.ArrayList;
+import utils.ISerializer;
+import java.util.LinkedList;
+import java.util.List;
 import java.util.Scanner;
 
-public class NewsFeed {
-    private ArrayList<Post> posts;
+public class NewsFeed implements ISerializer {
+    private List<Post> posts;
     private Scanner input = new Scanner(System.in);
 
     public NewsFeed() {
-        this.posts = new ArrayList<>();
+        this.posts = new LinkedList<>();
     }
 
     public boolean addPost() {
@@ -255,5 +257,9 @@ public class NewsFeed {
         } catch (IOException e) {
             System.out.println("<Error loading posts>");
         }
+    }
+
+    public String fileName(){
+        return "posts.txt";
     }
 }

@@ -1,4 +1,4 @@
-package posts;
+package models;
 
 public abstract class LikedPost extends Post {
 
